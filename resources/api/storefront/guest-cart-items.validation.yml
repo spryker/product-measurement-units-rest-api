@@ -8,7 +8,9 @@ post:
                             amount:
                                 - Optional:
                                       constraints:
-                                          - Type:
-                                                type: numeric
-                                          - GreaterThan:
-                                                value: 0
+                                          - Sequentially:
+                                                constraints:
+                                                    - Type:
+                                                          type: numeric
+                                                    - GreaterThan:
+                                                          value: 0

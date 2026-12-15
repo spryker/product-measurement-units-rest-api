@@ -19,7 +19,7 @@
         "spryker/transfer": "^3.42.0"
     },
     "require-dev": {
-        "spryker/api-platform": "^1.0.0",
+        "spryker/api-platform": "^1.61.0",
         "spryker/code-sniffer": "*",
         "spryker/decimal-object": "*",
         "spryker/propel": "*",
@@ -56,6 +56,6 @@
         }
     },
     "conflict": {
-        "spryker/api-platform": "<1.23.0"
+        "spryker/api-platform": "<1.61.0"
     }
 }
